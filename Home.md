@@ -10,7 +10,7 @@ De video opnames zullen gemaakt worden met een camera module die op de Raspberry
 ## Opbouw en schema
 De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en een Camera module.
 
-[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Schema)
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Opbouw-en-schema)
 # Installatie
 ## Het programma
 ## File sharing
