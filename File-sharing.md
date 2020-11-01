@@ -32,6 +32,8 @@
 
 ![apache2 werkend](https://i.stack.imgur.com/1NOHl.jpg)
 
+**We gaan nu naar de map "html" waar dat we de "index.html" file verwijderen:**
+
 `cd /var/www/html`
 
 `sudo rm index.html`
