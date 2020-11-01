@@ -12,3 +12,5 @@
 
 [Wifi netwerk](https://github.com/Elecjordi/Nestkast-monitoring/wiki#wifi-netwerk)
 
+[Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki#script)
+
