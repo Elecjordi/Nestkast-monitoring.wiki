@@ -1,8 +1,22 @@
 # Installeren van Owncloud op Raspberry Pi 4B
-Als eerste gaan we kijken of de Raspberry Pi 4B up to date is en we gaan een webserver downloaden (apache2). Deze zal de ownCloud-interface bedienen:
+Als eerste gaan we kijken of de Raspberry Pi 4B up to date is en gaan we een webserver downloaden (apache2). Deze zal de ownCloud-interface bedienen:
 
 `sudo apt-get update`
 
 `sudo apt-get upgrade` 
 
 `sudo apt-get install apache2`
+
+Vervolgens gaan we met volgende commando's een aantal hulpbibliotheken installeren van php7.4:
+
+`sudo apt install -y apt-transport-https lsb-release ca-certificates wget`
+
+`sudo wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg`
+
+`echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/php.list`
+
+`sudo apt update`
+
+`sudo apt install php7.4`
+
+`sudo apt install php7.4-cli php7.4-fpm php7.4-bcmath php7.4-curl php7.4-gd php7.4-intl php7.4-json php7.4-mbstring php7.4-mysql php7.4-opcache php7.4-sqlite3 php7.4-xml php7.4-zip`
