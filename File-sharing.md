@@ -30,8 +30,9 @@
 
 **We zien nu volgend voorbeeld apache2 webserver is werkend:**
 
-![apache2 werkend](https://www.raspberrypi.org/documentation/remote-access/web-server/images/apache-it-works.png)
+![apache2 werkend](https://www.itzgeek.com/wp-content/uploads/2017/06/Install-LAMP-Server-on-Debian-9-Stretch-Apache2-Default-Page.jpg)
 
 `cd /var/www/html`
+
 `sudo rm index.html`
 
