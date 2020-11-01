@@ -1,4 +1,7 @@
 # Installeren van Owncloud op Raspberry Pi 4B
+
+![Owncloud](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/OwnCloud2-Logo.svg/1200px-OwnCloud2-Logo.svg.png)
+
 **Als eerste gaan we kijken of de Raspberry Pi 4B up to date is en gaan we een webserver downloaden (apache2). Deze zal de ownCloud-interface bedienen:**
 
 `sudo apt-get update`
