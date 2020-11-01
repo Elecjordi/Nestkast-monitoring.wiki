@@ -9,7 +9,7 @@ De video opnames zullen gemaakt worden met een camera module die op de Raspberry
 - Camera module
 ## Opbouw
 De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en een Camera module zoals hieronder weergegeven:
-![Raspberry Pi 4B](https://cdn.antratek.nl/media/product/168/raspberry-pi-4-model-b-4gb-rpi4-modbp-4gb-e56.jpg)![Pir sensor](https://cdn.antratek.nl/media/product/0f2/pir-motion-sensor-ada-189-b29.jpg)
+![Raspberry Pi 4B](https://cdn.antratek.nl/media/product/168/raspberry-pi-4-model-b-4gb-rpi4-modbp-4gb-e56.jpg)![Pir sensor](https://ae01.alicdn.com/kf/HTB1_BkYXQL0gK0jSZFAq6AA9pXam/HC-SR501-Pas-Ir-Pyro-elektrische-Infrarood-Pir-Motion-Sensor-Detector-Module-Voor-Arduino-Voor-Raspberry.jpg)
 # Installatie
 ## Het programma
 ## File sharing
