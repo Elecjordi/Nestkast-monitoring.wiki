@@ -27,3 +27,11 @@
 **Als dit is gebeurd gaan we de webserver (apache2) herstarten met volgend commando:**
 
 `sudo service apache2 restart`
+
+**We zien nu volgend voorbeeld apache2 webserver is werkend:**
+
+![apache2 werkend](https://www.raspberrypi.org/documentation/remote-access/web-server/images/apache-it-works.png)
+
+`cd /var/www/html`
+`sudo rm index.html`
+
