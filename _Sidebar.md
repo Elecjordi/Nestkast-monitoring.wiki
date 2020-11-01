@@ -6,11 +6,11 @@
 
 # [Installatie](https://github.com/Elecjordi/Nestkast-monitoring/wiki#installatie)
 
-[Het programma](https://github.com/Elecjordi/Nestkast-monitoring/wiki#het-programma)
+[Het programma](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Het-Programma)
 
-[File sharing](https://github.com/Elecjordi/Nestkast-monitoring/wiki#file-sharing)
+[File sharing](https://github.com/Elecjordi/Nestkast-monitoring/wiki/File-sharing)
 
-[Wifi netwerk](https://github.com/Elecjordi/Nestkast-monitoring/wiki#wifi-netwerk)
+[Wifi netwerk](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
-[Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki#script)
+[Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Script)
 
