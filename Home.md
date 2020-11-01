@@ -8,13 +8,8 @@ De video opnames zullen gemaakt worden met een camera module die op de Raspberry
 - Pir sensor (infrarood sensor)
 - Camera module
 ## Opbouw en schema
-De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en een Camera module zoals hieronder weergegeven:
-
-Raspberry Pi 4B =
-### ![Raspberry Pi 4B](https://cdn.antratek.nl/media/product/168/raspberry-pi-4-model-b-4gb-rpi4-modbp-4gb-e56.jpg)
-
-Pir sensor (infrarood sensor) =
-![Pir sensor](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/raw/main/Raspberry%20Pi%20PIR%20motion%20sensor.png)
+De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en een Camera module.
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Schema)
 # Installatie
 ## Het programma
 ## File sharing
