@@ -50,5 +50,9 @@
 
 `sudo mkdir data`
 
+**Voor deze map "data" geven we apache-machtigingen om deze te gebruiken met het volgend commando: **
+
+`sudo chown -R www-data:www-data /var/www/`
+
 
 
