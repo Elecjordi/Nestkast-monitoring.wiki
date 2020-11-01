@@ -14,7 +14,7 @@ Raspberry Pi 4B =
 ### ![Raspberry Pi 4B](https://cdn.antratek.nl/media/product/168/raspberry-pi-4-model-b-4gb-rpi4-modbp-4gb-e56.jpg)
 
 Pir sensor (infrarood sensor) =
-### ![Pir sensor](https://projects-static.raspberrypi.org/projects/physical-computing-with-scratch14/ae3c57b22a7141d5f3e22b9f0c0959aceabdb0de/en/images/pir_wiring.png)
+![Pir sensor](https://projects-static.raspberrypi.org/projects/physical-computing-with-scratch14/ae3c57b22a7141d5f3e22b9f0c0959aceabdb0de/en/images/pir_wiring.png)
 # Installatie
 ## Het programma
 ## File sharing
