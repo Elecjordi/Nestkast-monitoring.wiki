@@ -38,3 +38,10 @@
 
 `sudo rm index.html`
 
+**Nu gaan we de software van Owncloud downloaden in een zip bestand. Dit gaan we downloaden en vervolgens uitpakken in de map "html":**
+
+`sudo wget https://download.owncloud.org/community/owncloud-complete-20200731.zip`
+
+`sudo unzip owncloud-complete-20200731.zip`
+
+
