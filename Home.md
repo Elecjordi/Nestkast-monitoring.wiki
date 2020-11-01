@@ -29,6 +29,7 @@ We hebben gekozen voor file sharing via Owncloud.
 Dit omdat het handig is voor een gebruiker om alle bestanden op 1 plek te hebben. Je werkt niet meer met harde schijven of een usb stick maar met een cloud die draai op de Raspberry Pi 4B. We kunnen dus alle video opnames van de nestkast monitoring op een plaats terug vinden en downloaden.
 
 Om de installatie van Owncloud op de Raspberry Pi 4B te volgen:
+
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/File-sharing)
 
 ## Wifi netwerk
