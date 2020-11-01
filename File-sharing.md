@@ -44,4 +44,11 @@
 
 `sudo unzip owncloud-complete-20200731.zip`
 
+**Als dit is gebeurd springen we naar de map "onwcloud" waar dat we de map "data" in aanmaken:**
+
+`cd /var/www/html/owncloud`
+
+`sudo mkdir data`
+
+
 
