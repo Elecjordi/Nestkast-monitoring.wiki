@@ -19,6 +19,7 @@ De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en e
 # Installatie
 ## Het programma
 Het programma is zo gemaakt dat bij beweging een video opnamen wordt gemaakt. Als er beweging blijft zal de video opnamen 5 minuten duren en dan opgesplitst worden naar een volgende opnamen. 
+
 Bij geen beweging stopt de opnamen gewoon en wordt deze opgeslagen. Deze video opnamen zal opgeslagen worden in een map op de Raspberry Pi 4B die de naam vogelkast heeft. Deze map is gekoppeld met een cloud waar dat alle video's met datum en tijd zichtbaar zullen worden en downloadbaar.
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Het-Programma)
