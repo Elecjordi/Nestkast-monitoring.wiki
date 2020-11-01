@@ -1,8 +1,8 @@
 # [Homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
 
-[Onderdelen](https://github.com/Elecjordi/Nestkast-monitoring/wiki#onderdelen)
+[Onderdelen](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Onderdelen)
 
-[Opbouw](https://github.com/Elecjordi/Nestkast-monitoring/wiki#opbouw)
+[Opbouw en schema](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Opbouw-en-schema)
 
 # [Installatie](https://github.com/Elecjordi/Nestkast-monitoring/wiki#installatie)
 
