@@ -1,5 +1,5 @@
 # Installeren van Owncloud op Raspberry Pi 4B
-## Als eerste gaan we kijken of de Raspberry Pi 4B up to date is en gaan we een webserver downloaden (apache2). Deze zal de ownCloud-interface bedienen:
+**Als eerste gaan we kijken of de Raspberry Pi 4B up to date is en gaan we een webserver downloaden (apache2). Deze zal de ownCloud-interface bedienen:**
 
 `sudo apt-get update`
 
