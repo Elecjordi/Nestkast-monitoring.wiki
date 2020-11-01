@@ -8,4 +8,4 @@
 
 ## Camera module:
 
-![Camera module ](https://projects-static.raspberrypi.org/projects/getting-started-with-picamera/2056901202518800fe8663ec75e359a827773514/en/images/connect-camera.gif)
+![Camera module](https://projects-static.raspberrypi.org/projects/getting-started-with-picamera/2056901202518800fe8663ec75e359a827773514/en/images/connect-camera.gif)
