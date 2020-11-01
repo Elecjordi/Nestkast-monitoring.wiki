@@ -28,7 +28,7 @@
 
 `sudo service apache2 restart`
 
-**We zien nu volgend voorbeeld apache2 webserver is werkend:**
+**We zien nu volgend voorbeeld dat apache2 webserver werkend is:**
 
 ![apache2 werkend](https://i.stack.imgur.com/1NOHl.jpg)
 
