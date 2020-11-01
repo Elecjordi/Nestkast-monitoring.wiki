@@ -10,3 +10,5 @@
 
 [File sharing](https://github.com/Elecjordi/Nestkast-monitoring/wiki#file-sharing)
 
+[Wifi netwerk](https://github.com/Elecjordi/Nestkast-monitoring/wiki#wifi-netwerk)
+
