@@ -1,6 +1,6 @@
 Hier ziet u het Python programma: 
 
-`from gpiozero import MotionSensor
+from gpiozero import MotionSensor
 from time import sleep
 from picamera import PiCamera
 pir = MotionSensor(4) #pin nr
@@ -31,4 +31,4 @@ while True:
                 print("Stop Recording")
                 recording = 0
                 teller = 0
-`
+
