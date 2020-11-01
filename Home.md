@@ -9,7 +9,7 @@ De video opnames zullen gemaakt worden met een camera module die op de Raspberry
 - Camera module
 ## Opbouw
 De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en een Camera module zoals hieronder weergegeven:
-### ![Aansluiting Pir sensor](https://www.researchgate.net/profile/Zakaria_Rada2/publication/312218161/figure/fig4/AS:449572641218565@1484197878813/Connect-the-PIR-Sensor-with-Raspberry-Pi.png)
+### ![Raspberry Pi 4B](https://cdn.antratek.nl/media/product/168/raspberry-pi-4-model-b-4gb-rpi4-modbp-4gb-e56.jpg)
 # Installatie
 ## Het programma
 ## File sharing
