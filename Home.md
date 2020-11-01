@@ -24,4 +24,7 @@ De installatie is opgebouwd uit een Raspberry Pi 4B, Pir sensor (infrarood) en e
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/File-sharing)
 
 ## Wifi netwerk
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
+
 ## Script
+[Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Script)
