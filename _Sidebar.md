@@ -1,4 +1,4 @@
-# [Homepage](https://github.com/Elecjordi/Nestkast-monitoring)
+# [Homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
 
 [Onderdelen](https://github.com/Elecjordi/Nestkast-monitoring/wiki#onderdelen)
 
