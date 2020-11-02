@@ -92,13 +92,19 @@
 **Als de MariaDB database is aangemaakt geven we al de gegevens juist in bij de inlog pagina van Owncloud:** 
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20test%20owlcloud.PNG)
-**voor een inlog voorbeeld**
+**voor een voorbeeld**
 
 **Als alles juist in ingevuld van inlog gegevens owncloud zal er een account aangemaakt worden. Dit kan even duren vervolgens krijg je het inlog scherm te zien, vul hier je inlog gegevens in en je owncloud account is aangemaakt:**
 
 **Voorbeeld inlog scherm:** 
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20venster%20Owncloud.PNG)
+
+**Voorbeeld als je account is aangemaakt:**
+
+
+
+
 
 
 
