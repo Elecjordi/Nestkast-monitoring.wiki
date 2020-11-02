@@ -89,7 +89,11 @@
 
 `exit`
 
-**Als de MariaDB database is aangemaakt geven we al de gegevens juist in bij de inlog pagina van Owncloud:** [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20test%20owlcloud.PNG)
+**Als de MariaDB database is aangemaakt geven we al de gegevens juist in bij de inlog pagina van Owncloud:** 
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20test%20owlcloud.PNG)
+
+**Voor een inlog voorbeeld:**
 
 
 
