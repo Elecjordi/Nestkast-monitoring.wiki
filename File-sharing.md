@@ -77,7 +77,7 @@
 
 **Dan gaan we de database naam instellen kies je eigen database naam:**
 
-`CREATE DATABASE `database_name`;`
+`CREATE DATABASE **`database_name`**;`
 
 
 
