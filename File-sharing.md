@@ -81,6 +81,9 @@
 
 `CREATE DATABASE `database_name`;`
 
+**Nu gaan we de nodige rechten toekennen zodat de nieuwe gebruiker deze database kan gebruiken:**
+
+`GRANT ALL PRIVILEGES ON database_name.* TO 'newuser'@'localhost';`
 
 
 
