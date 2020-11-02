@@ -65,6 +65,18 @@
 
 `sudo apt install mariadb-server`
 
+**Als deze database software is gedownload gaan we nu een database aanmaken in MariaDB met deze commando's:**
+
+`sudo mysql -u root -p`
+
+**Nu zal er een passwoord gevraagd worden om in te loggen bij MariaDB. Geef het passwoord in waar dat je mee inlogt op SSH bij Raspberry Pi 4B**
+
+**Als je bent ingelogd gaan we verder met de database aanmaken. Geef bv als newuser "pi" in en het passwoord kies je zelfs wat je gemakkelijk kan onthouden:**
+
+`CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
+
+
+
 
 
 
