@@ -54,9 +54,9 @@
 
 `sudo chown -R www-data:www-data /var/www/`
 
-**Als alles goed is geïnstalleerd krijgen we nu volgend login scherm te zien. 
+**Als alles goed is geïnstalleerd krijgen we nu volgend login scherm te zien.** 
 
-Surf naar "ipadress/owncloud":**
+**Surf naar "ipadress/owncloud":**
 
 
 
