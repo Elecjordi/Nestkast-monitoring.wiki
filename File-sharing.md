@@ -61,4 +61,10 @@
 ![Owncloud login](https://www.howtoforge.com/images/owncloud_debian_jessie/owncloud_install.png)
 
 
+**Nu gaan we MySQL/MariaDB (database) software downloaden met volgende commando:**
+
+`sudo apt install mariadb-server`
+
+
+
 
