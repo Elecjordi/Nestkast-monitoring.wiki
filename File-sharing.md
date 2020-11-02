@@ -75,9 +75,9 @@
 
 `CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
 
-**Dan gaan we de database naam instellen kies je eigen database naam:**
+**Dan gaan we de database naam instellen kies je eigen database naam en type deze zo CREATE DATABASE `database_name`; ":**
 
-CREATE DATABASE `database_name`;
+`CREATE DATABASE `database_name`;`
 
 
 
