@@ -77,7 +77,11 @@
 
 **Dan gaan we de database naam instellen kies je eigen database naam:**
 
+**Kijk voor het juist typen van het commando op deze site bij het gedeelte database aanmaken:** [Klik hier](https://learn.pi-supply.com/make/build-your-own-cloud-storage-file-server-with-a-raspberry-pi/)
+
 `CREATE DATABASE `database_name`;`
+
+
 
 
 
