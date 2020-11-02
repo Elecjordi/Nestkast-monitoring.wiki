@@ -58,7 +58,7 @@
 
 **Surf naar "ipadres/owncloud":**
 
-![Owncloud login](https://cloudcone.com/docs/wp-content/uploads/sites/2/2017/05/owncloud-db-589x1024.png)
+![Owncloud login](https://www.howtoforge.com/images/owncloud_debian_jessie/owncloud_install.png)
 
 
 
