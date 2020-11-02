@@ -56,7 +56,7 @@
 
 **Als alles goed is geïnstalleerd krijgen we nu volgend login scherm te zien.** 
 
-**Surf naar "ipadress/owncloud":**
+**Surf naar "ipadres/owncloud":**
 
 
 
