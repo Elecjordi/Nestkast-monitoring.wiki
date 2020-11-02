@@ -85,7 +85,9 @@
 
 `GRANT ALL PRIVILEGES ON database_name.* TO 'newuser'@'localhost';`
 
+**Sluit nu de MariaDB command line mooi af met dit commando:**
 
+`exit`
 
 
 
