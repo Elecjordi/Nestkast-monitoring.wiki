@@ -89,6 +89,8 @@
 
 `exit`
 
+**Als de MariaDB database is aangemaakt geven we al de gegevens juist in bij de inlog pagina van Owncloud:**
+
 
 
 
