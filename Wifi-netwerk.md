@@ -36,10 +36,19 @@ iptables-persistent`
 
 `sudo nano /etc/dhcpcd.conf`
 
-**Voorbeeld van lijnen code die moeten worden toegevoegd:**
+**Voorbeeld van lijnen code die moeten worden toegevoegd helemaal beneden in deze file:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Statisch%20ip%20adres%20instellen.PNG)
 
+**Routering en IP-masquerading inschakelen**
+
+Zet de volgen lijnen code in de file "routed-ap.conf": 
+
+`sudo nano /etc/sysctl.d/routed-ap.conf`
+
+**Voorbeeld van lijnen code die toegevoegd worden aan de file "routed-ap.conf":
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Routering%20en%20IP-masquerading%20inschakelen.PNG)
 
 
 
