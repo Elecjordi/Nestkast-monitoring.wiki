@@ -133,6 +133,12 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 **Zo dit waren de 2 manieren om een wifi netwerk te maken.**
 
+## Bronnen:
+
+Pi-ap:
+
+[Klik hier](https://github.com/f1linux/pi-ap)
+
 [Terug naar homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
 
 
