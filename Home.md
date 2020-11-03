@@ -47,4 +47,7 @@ Om met je cloud te verbinden in je tuin gaan we een netwerk installeren op de Ra
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
 ## Script
+
+Hier vind u het installatie script van de nestkast monitoring. Dit is gemakkelijk voor degene die alles in 1 klik willen installeren.
+
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Script)
