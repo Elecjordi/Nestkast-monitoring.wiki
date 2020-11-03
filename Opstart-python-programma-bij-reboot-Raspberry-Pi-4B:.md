@@ -11,7 +11,7 @@
 
 `sudo nano /etc/rc.local`
 
-**Voorbeeld van lijnen code die zijn toegevoegd aan "rc-local":**
+**Voorbeeld van lijnen code die zijn toegevoegd aan "rc-local" beneden in de file:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/rc-local.PNG)
 
