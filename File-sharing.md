@@ -114,7 +114,9 @@
 
 `sudo nano config.php`
 
-**Voorbeeld van de lijnen code die moeten worden toegevoegd:** [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG)
+**Voorbeeld van de lijnen code die moeten worden toegevoegd:** 
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG)
 
 
 
