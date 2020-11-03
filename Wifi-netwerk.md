@@ -42,11 +42,11 @@ iptables-persistent`
 
 **Routering en IP-masquerading inschakelen**
 
-Zet de volgen lijnen code in de file "routed-ap.conf": 
+**Zet de volgen lijnen code in de file "routed-ap.conf":** 
 
 `sudo nano /etc/sysctl.d/routed-ap.conf`
 
-**Voorbeeld van lijnen code die toegevoegd worden aan de file "routed-ap.conf":
+**Voorbeeld van lijnen code die toegevoegd worden aan de file "routed-ap.conf":**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Routering%20en%20IP-masquerading%20inschakelen.PNG)
 
