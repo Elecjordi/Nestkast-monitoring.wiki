@@ -36,7 +36,9 @@ iptables-persistent`
 
 `sudo nano /etc/dhcpcd.conf`
 
-**Voorbeeld van lijnen code die moeten worden toegevoegd:
+**Voorbeeld van lijnen code die moeten worden toegevoegd:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Statisch%20ip%20adres%20instellen.PNG)
 
 
 
