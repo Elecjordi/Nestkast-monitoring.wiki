@@ -151,11 +151,19 @@
 
 **Installatie owncloud:**
 
+* Tutorial:
+
 [Klik hier](https://learn.pi-supply.com/make/build-your-own-cloud-storage-file-server-with-a-raspberry-pi/)
+
+* Owncloud website zip:
+
+[Klik hier](https://owncloud.com/download-server/)
 
 **Installatie MariaDB:**
 
-[Klik hier](https://medium.com/better-programming/how-to-install-mysql-on-a-raspberry-pi-ad3f69b4a094)
+[Klik hier](https://pimylifeup.com/raspberry-pi-mysql/)
+
+
 
 
 
