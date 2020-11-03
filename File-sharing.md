@@ -104,6 +104,18 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG)
 
+**Als je account is toegevoegd moet je de map waar dat je video opnames in komen nog koppelen aan owncloud. Voor dit mogelijk te maken zullen we eerst een lijn code moeten toevoegen in de map "config.php".
+
+**Eerst springen we naar de map:**
+
+`cd /var/www/html/owncloud/config`
+
+**Dan gaan we de file "config.php" bewerken en de lijnen code helemaal beneden plaatsen om lokaal toegankelijk te maken:**
+
+`sudo nano config.php`
+
+**Voorbeeld van de lijnen code die moeten worden toegevoegd:** [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG)
+
 
 
 
