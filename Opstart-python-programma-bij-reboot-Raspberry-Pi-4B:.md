@@ -5,7 +5,7 @@
 * In de "rc-local" file mee laten opstarten (Bij de installatie stap voor stap mogelijk)
 * Als bash-script laten opstarten (Mogelijkheid bij het installeren van de volledige installatie script)
 
-**Met de file "rc-local" mee laten opstarten.**
+### Met de file "rc-local" mee laten opstarten.
 
 **Spring eerst naar de file "rc-local" en bewerk deze:**
 
