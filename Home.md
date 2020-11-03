@@ -41,6 +41,9 @@ Hier leggen we uit op welke manieren je het python programma mee kan laten opsta
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Opstart-python-programma-bij-reboot-Raspberry-Pi-4B:)
 
 ## Wifi netwerk
+
+Om met je owncloud te kunnen verbinden in je tuin gaan we een netwerk installeren op de Raspberry Pi 4B. Dit netwerk is zo geïnstalleerd dat het geen internet toegang bied, maar je kan wel mee naar je owncloud surfen en je video opnames bekijken.
+
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
 ## Script
