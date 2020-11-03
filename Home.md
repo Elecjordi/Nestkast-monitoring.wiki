@@ -2,7 +2,9 @@
 In dit project is het de bedoeling dat we een monitoring gaan doen van een nestkast voor steenuiltjes.
 Dit omdat deze uiltjes weinig nestmogelijk-heden hebben. We gaan het project aanpakken door een Raspberry Pi 4B te gebruiken als klein computertje en hier video beelden op te verzamelen. Dit gaan we doen door bij het telkens binnenvliegen van een steenuiltje dit te detecteren. De detectie zal gebeuren met een infrarood pir sensor die beweging detecteert. 
 
-De video opnames zullen gemaakt worden met een camera module die op de Raspberry Pi 4B aangesloten kan worden. Deze opnames zullen zichtbaar worden en downloadbaar van op een cloud. De cloud zal draaien op de Raspberry Pi 4B waarmee verbonden kan worden aan de hand van ook een draaiend netwerk op de Raspberry pi 4B.
+De video opnames zullen gemaakt worden met een camera module die op de Raspberry Pi 4B aangesloten kan worden. Deze opnames zullen zichtbaar worden en downloadbaar van op een cloud. De cloud zal draaien op de Raspberry Pi 4B waarmee verbonden kan worden aan de hand van ook een draaiend netwerk op de Raspberry pi 4B. 
+
+Ook zal het python programma voor heel deze werking automatisch opstarten bij het booten van de Raspberry Pi 4B.
 
 ## Onderdelen
 - Raspberry Pi 4B
