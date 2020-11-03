@@ -45,5 +45,8 @@
 
 **Opstart bij reboot python programma:**
 
-[Klik hier](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/)
+* [Klik hier](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/)
+
+[Terug naar homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
+
  
