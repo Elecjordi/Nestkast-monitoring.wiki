@@ -120,12 +120,14 @@
 
 **Als dit is gebeurd gaan we nu de map toevoegen op owncloud. Dat gaan we doen door op instellingen en beheerder opslaglimiet te klikken, dan gaan we de map toevoegen. We geven de naam, externe opslag (op lokaal zetten) en de Configuratie (Het pad naar de map dat je wilt toevoegen):**
 
-Voor een voorbeeld:
+**Voor een voorbeeld:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Map%20lokaal%20toevoegen%20owncloud.PNG)
 
 
 **Nu zal je zien dat de map "Vogelkast" is toegevoegd:**
+
+**Voor een voorbeeld:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG)
 
