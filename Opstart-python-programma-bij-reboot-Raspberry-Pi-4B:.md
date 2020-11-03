@@ -35,7 +35,7 @@
 
 **Hier komt telkens elke gebeurtenis in wanneer de Raspberry Pi 4B een video opname heeft gemaakt.**
 
-Hier ziet u een voorbeeld van de lijnen code in het installatie script. Deze lijnen code zullen het bash.script voor de opstart van het python programma bij reboot installeren:  
+**Hier ziet u een voorbeeld van de lijnen code in het installatie script. Deze lijnen code zullen het bash.script voor de opstart van het python programma bij reboot installeren:**  
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Bij%20reboot%20start%20python%20programma.PNG)
 
