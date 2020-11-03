@@ -95,6 +95,8 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 **Voorbeeld van wifi netwerk Raspberry Pi 4B:**
 
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/123461006_2734546413462312_8698287829363407762_n.jpg)
+
 
 
 
