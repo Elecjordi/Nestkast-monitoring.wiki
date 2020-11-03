@@ -129,6 +129,9 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Script%20netwerk%20gedeelte.PNG)
 
+**Na een reboot zal het wifi netwerk tevoorschijn komen:**
+
+**Zo dit waren de 2 manieren om een wifi netwerk te maken.**
 
 
 
