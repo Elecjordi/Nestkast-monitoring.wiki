@@ -21,5 +21,7 @@
 
 ## Bronnen:
 
+**Opstart bij reboot python programma:**
+
 [Klik hier](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/)
  
