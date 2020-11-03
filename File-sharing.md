@@ -147,6 +147,23 @@
 
 **Zo nu is owncloud geïnstalleerd en klaar voor gebruik.**
 
+## Bronnen:
+
+**Installatie owncloud:**
+
+[Klik hier](https://learn.pi-supply.com/make/build-your-own-cloud-storage-file-server-with-a-raspberry-pi/)
+
+**Installatie MariaDB:**
+
+[Klik hier](https://medium.com/better-programming/how-to-install-mysql-on-a-raspberry-pi-ad3f69b4a094)
+
+
+
+
+
+
+
+
 
 
 
