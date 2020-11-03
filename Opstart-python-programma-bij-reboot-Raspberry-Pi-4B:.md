@@ -15,7 +15,7 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/rc-local.PNG)
 
-**Als bash script laten runnen van uit installatie script:**
+### Als bash script laten runnen van uit installatie script:
 
 
 
