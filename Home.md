@@ -34,6 +34,10 @@ Om de installatie van Owncloud op de Raspberry Pi 4B te volgen:
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/File-sharing)
 
+## Opstart python programma bij reboot Raspberry Pi 4B:
+
+
+
 ## Wifi netwerk
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
