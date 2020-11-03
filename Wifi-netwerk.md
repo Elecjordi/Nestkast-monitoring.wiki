@@ -97,6 +97,37 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/123461006_2734546413462312_8698287829363407762_n.jpg)
 
+## Bij het installeren van het netwerk van uit een installatie script gaan we als volgt te werk.
+
+**Eerst gaan we de wifi netwerk software downloaden op de Raspberry Pi 4B in de map waar dat de installatie script in staat:**
+
+`git clone https://github.com/f1linux/pi-ap`
+
+**Als dit is gebeurd springen we naar "pi-ap":**
+
+`cd pi-ap`
+
+**Hier bewerken we de file "install.sh" in, veranderen "eth0" naar "wlan0":**
+
+`sudo nano install.sh`
+
+**Bekijk dit voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/tree/main/Wifi%20netwerk%20files/Install.sh)
+
+**Als dit gebeurd bewerken we ook de file "variables.sh":**
+
+`sudo nano variables.sh`
+
+**Hier bewerken we het volgende in hostname, SSID en APWPASSWD:**
+
+**Bekijk dit voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/tree/main/Wifi%20netwerk%20files/variables.sh)
+
+**Hier ziet u een voorbeeld van de code in het installatie script. Je kan zien dat we een aantal commando's voor het netwerk doen en dat we de folder en files rechten geven:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Script%20netwerk%20gedeelte.PNG)
 
 
 
