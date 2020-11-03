@@ -145,7 +145,9 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Ip%20adres%20veranderen%20of%20toevoegen%20voor%20een%20goede%20werking.PNG)
 
-**Zo nu is owncloud geïnstalleerd en klaar voor gebruik.**
+**Zo nu is owncloud geïnstalleerd en klaar voor gebruik. Speel het python programma "Nestkast.py" af en er zullen video opnames gemaakt worden bij beweging:**
+
+`sudo python Nestkast.py`
 
 ## Bronnen:
 
