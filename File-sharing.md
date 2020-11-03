@@ -131,6 +131,21 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG)
 
+**Als je Raspberry Pi 4B een ander netwerk zou krijgen, vergeet dat ook niet het IP adres te veranderen of toe te voegen. Dit doe je in de map "config.php" om owncloud werkend te houden:**
+
+**Spring eerst naar deze map:**
+
+`cd /var/www/html/owncloud/config` 
+
+**Bewerkt dan de file "config.php" voor het ip adres toe te voegen of te veranderen:**
+
+`sudo nano config.php`
+
+**voor en voorbeeld van het ip toevoegen of veranderen in de file van boven:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Ip%20adres%20veranderen%20of%20toevoegen%20voor%20een%20goede%20werking.PNG)
+
+**Zo nu is owncloud geïnstalleerd en klaar voor gebruik.**
 
 
 
