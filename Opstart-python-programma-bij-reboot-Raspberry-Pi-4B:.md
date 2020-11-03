@@ -17,7 +17,27 @@
 
 ### Als bash script laten runnen van uit installatie script:
 
+**Als eerste gaan we een Unit File maken in de map waar dat de installatie script in staat:**
 
+`touch bootstart.service`
+
+**Dan gaan we de volgende lijnen code toevoegen in de file:**
+
+`sudo nano bootstart.service`
+
+**Voorbeeld lijnen code die toegevoegd zijn:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Boot.service.PNG)
+
+**We maken ook nog een file "Nestkast.log" aan in de folder waar dat de installatie script ook in staat:**
+
+`touch Nestkast.log`
+
+**Hier komt telkens elke gebeurtenis in wanneer de Raspberry Pi 4B een video opname heeft gemaakt.**
+
+Hier ziet u een voorbeeld van de lijnen code in het installatie script. Deze lijnen code zullen het bash.script voor de opstart van het python programma bij reboot installeren:  
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Bij%20reboot%20start%20python%20programma.PNG)
 
 ## Bronnen:
 
