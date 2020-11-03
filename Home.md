@@ -42,7 +42,7 @@ Hier leggen we uit op welke manieren je het python programma mee kan laten opsta
 
 ## Wifi netwerk
 
-Om met je owncloud te kunnen verbinden in je tuin gaan we een netwerk installeren op de Raspberry Pi 4B. Dit netwerk is zo geïnstalleerd dat het geen internet toegang bied, maar je kan wel mee naar je owncloud surfen en je video opnames bekijken.
+Om met je cloud te verbinden in je tuin gaan we een netwerk installeren op de Raspberry Pi 4B. Dit netwerk is zo geïnstalleerd dat het geen internet toegang bied, maar je kan er wel mee naar je cloud surfen en je video opnames downloaden.
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
