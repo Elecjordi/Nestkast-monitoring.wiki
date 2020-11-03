@@ -163,6 +163,8 @@
 
 [Klik hier](https://pimylifeup.com/raspberry-pi-mysql/)
 
+[Terug naar homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
+
 
 
 
