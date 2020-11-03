@@ -78,6 +78,27 @@ uit:**
 
 `sudo rfkill unblock wlan`
 
+**Configureren van de access point**
+
+**Bewerk het hostapd-configuratiebestand, dat zich bevindt in /etc/hostapd/hostapd.conf, om
+de verschillende parameters voor uw draadloze netwerk toe te voegen:**
+
+`sudo nano /etc/hostapd/hostapd.conf`
+
+**Hier ziet u een voorbeeld van de verschillende parameters die zijn toegevoegd aan de file "hostapd.conf":**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/hostapd.conf.PNG)
+
+**Na een reboot van de Raspberry Pi 4B zal je wifi netwerk tevoorschijn komen:**
+
+`sudo systemctl reboot`
+
+**Voorbeeld van wifi netwerk Raspberry Pi 4B:**
+
+
+
+
+
 
 
 
