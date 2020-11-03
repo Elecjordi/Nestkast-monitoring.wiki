@@ -10,6 +10,8 @@
 
 [File sharing](https://github.com/Elecjordi/Nestkast-monitoring/wiki/File-sharing)
 
+[Opstart python programma bij reboot Raspberry Pi 4B:](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Opstart-python-programma-bij-reboot-Raspberry-Pi-4B:)
+
 [Wifi netwerk](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
 
 [Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Script)
