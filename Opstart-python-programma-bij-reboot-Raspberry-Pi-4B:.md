@@ -39,6 +39,8 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Bij%20reboot%20start%20python%20programma.PNG)
 
+**Dit waren de manieren voor bij een reboot van de Raspberry Pi 4B het python programma mee te laten opstarten (gehele werking).**
+
 ## Bronnen:
 
 **Opstart bij reboot python programma:**
