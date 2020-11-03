@@ -2,7 +2,7 @@
 
 **Bij de reboot van de Raspberry Pi 4B een python programma mee laten opstarten zijn er 2 opties:**
 
-* In de "rc-loacl" file mee laten opstarten (Bij de installatie stap voor stap mogelijk)
+* In de "rc-local" file mee laten opstarten (Bij de installatie stap voor stap mogelijk)
 * Als bash-script laten opstarten (Mogelijkheid bij het installeren van de volledige installatie script)
 
 **Met de file "rc-local" mee laten opstarten.**
