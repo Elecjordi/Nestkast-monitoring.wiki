@@ -50,6 +50,36 @@ iptables-persistent`
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Routering%20en%20IP-masquerading%20inschakelen.PNG)
 
+**Stel nu de firewallregels in met volgend commando:**
+
+`sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE`
+
+**Sla nu de huidige firewallregels voor IPv4 en IPv6 op, deze regels worden geladen
+bij het opstarten van de netfilter-persistente service:**
+
+`sudo netfilter-persistent save`
+
+**Configureer de DHCP- en DNS-services voor het draadloze netwerk**
+
+**Wijzig de naam van het standaardconfiguratiebestand en bewerk een nieuw bestand:**
+
+`sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
+
+`sudo nano /etc/dnsmasq.conf`
+
+**Voeg het volgende toe aan het bestand en sla het op hier is een voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/dnsmasq.conf.PNG)
+
+**Controleer of de draadloze werking is gegarandeerd**
+
+**Om te zorgen dat WiFi-radio niet wordt geblokkeerd op uw Raspberry Pi, voer de volgende opdracht
+uit:**
+
+`sudo rfkill unblock wlan`
+
+
+
 
 
 
