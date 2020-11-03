@@ -42,7 +42,7 @@ iptables-persistent`
 
 **Routering en IP-masquerading inschakelen**
 
-**Zet de volgen lijnen code in de file "routed-ap.conf" bewerk deze:** 
+**Zet de volgende lijnen code in de file "routed-ap.conf" en bewerk deze:** 
 
 `sudo nano /etc/sysctl.d/routed-ap.conf`
 
