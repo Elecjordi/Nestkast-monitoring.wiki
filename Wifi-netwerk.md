@@ -135,7 +135,7 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 ## Bronnen:
 
-* Pi-ap:
+**Pi-ap:**
 
 * [Klik hier](https://github.com/f1linux/pi-ap)
 
