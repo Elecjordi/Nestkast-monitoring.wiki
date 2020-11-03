@@ -36,7 +36,7 @@ Om de installatie van Owncloud op de Raspberry Pi 4B te volgen:
 
 ## Opstart python programma bij reboot Raspberry Pi 4B:
 
-
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Opstart-python-programma-bij-reboot-Raspberry-Pi-4B:)
 
 ## Wifi netwerk
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Wifi-netwerk)
