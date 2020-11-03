@@ -135,9 +135,9 @@ de verschillende parameters voor uw draadloze netwerk toe te voegen:**
 
 ## Bronnen:
 
-Pi-ap:
+* Pi-ap:
 
-[Klik hier](https://github.com/f1linux/pi-ap)
+* [Klik hier](https://github.com/f1linux/pi-ap)
 
 [Terug naar homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
 
