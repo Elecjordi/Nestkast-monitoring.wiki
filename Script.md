@@ -50,6 +50,10 @@
 
 `./Nestkast-monitoring.sh`
 
+**Als het installatie script nu vraagt om iets te installeren of te overschrijven. Antwoord dan op alles "yes".**
+
+
+
 **Volledige installatie script voorbeeld:**
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/tree/main/Installatie%20script%20nestkast%20monitoring)
