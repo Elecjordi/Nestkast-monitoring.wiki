@@ -14,7 +14,7 @@
 
 `cd Nestkast-monitoring`
 
-**Daar zien we de zip file "Nestkast-monitoring.zip" in staan deze unzipe we nu met het commando:
+**Daar zien we de zip file "Nestkast-monitoring.zip" in staan deze unzipe we nu met het commando:**
 
 **Voorbeeld:**
 
@@ -24,7 +24,7 @@
 `sudo unzip Nestkast-monitoring.zip`
 
 
-**Als deze file nu unzipt is komt de map "Nestkast-monitoring" tevoorschijn:
+**Als deze file nu unzipt is komt de map "Nestkast-monitoring" tevoorschijn:**
 
 **Voorbeeld:**
 
@@ -38,11 +38,11 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Script%20files/Files%20script.JPG)
 
-**Je ziet nu in deze map de installatie script file staan "Nestkast-monitoring.sh". Geeft deze file de rechten om alles te kunnen installeren:
+**Je ziet nu in deze map de installatie script file staan "Nestkast-monitoring.sh". Geeft deze file de rechten om alles te kunnen installeren:**
 
 `sudo chmod 777 Nestkast-monitoring.sh`
 
-**Als deze file nu de rechten heeft om alles te kunnen installeren voer deze dan uit met het commando:
+**Als deze file nu de rechten heeft om alles te kunnen installeren voer deze dan uit met het commando:**
 
 `sudo python Nestkast-monitoring.sh`
 
