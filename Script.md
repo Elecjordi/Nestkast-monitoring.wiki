@@ -42,6 +42,10 @@
 
 `sudo chmod 777 Nestkast-monitoring.sh`
 
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Script%20files/File%20rechten%20geven.JPG)
+
 **Als deze file nu de rechten heeft om alles te kunnen installeren voer deze dan uit met het commando:**
 
 `sudo python Nestkast-monitoring.sh`
