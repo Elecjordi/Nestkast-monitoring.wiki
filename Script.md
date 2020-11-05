@@ -52,7 +52,23 @@
 
 **Als het installatie script nu vraagt om iets te installeren of te overschrijven. Antwoord dan op alles "yes".**
 
-**Nu het installatie script is geïnstalleerd check dan eerst de file 
+**Nu het installatie script is geïnstalleerd check dan eerst de file "config.php" of dat het ip adres van de Raspberry Pi 4B hier instaat.
+
+**Check je ip adres met het commando:**
+
+`ifconfig`
+
+**Spring dan naar de file "config.php":**
+
+`cd /var/www/html/owncloud`
+
+**Bewerk dan de file "config.php" en check of je ip adres van je pi er in staat of verander deze.**
+
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Ip%20adres%20veranderen%20of%20toevoegen%20voor%20een%20goede%20werking.PNG)
+
+**Als dit gebeurd is surf dan naar "ipadres/owncloud" en je zal het inlog scherm van owncloud zien:**
 
 
 
