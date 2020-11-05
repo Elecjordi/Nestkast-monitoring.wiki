@@ -48,7 +48,7 @@
 
 **Als deze file nu de rechten heeft om alles te kunnen installeren voer deze dan uit met het commando:**
 
-`sudo python Nestkast-monitoring.sh`
+`./Nestkast-monitoring.sh`
 
 **Volledige installatie script voorbeeld:**
 
