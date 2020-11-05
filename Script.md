@@ -52,6 +52,8 @@
 
 **Als het installatie script nu vraagt om iets te installeren of te overschrijven. Antwoord dan op alles "yes".**
 
+**Nu het installatie script is geïnstalleerd check dan eerst de file 
+
 
 
 **Volledige installatie script voorbeeld:**
