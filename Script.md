@@ -68,11 +68,41 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Ip%20adres%20veranderen%20of%20toevoegen%20voor%20een%20goede%20werking.PNG)
 
-**Als dit gebeurd is surf dan naar "ipadres/owncloud" en je zal het inlog scherm van owncloud zien. Vul hier je inlog gegevens in en je owncloud account zal gemaakt worden.**
+**Als dit gebeurd is surf dan naar "ipadres/owncloud" en je zal het inlog scherm van owncloud zien. Vul hier je inlog gegevens in en je owncloud account zal gemaakt worden, laat de database op "SQLite" staan.**
 
 **Voorbeeld:**
 
-[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20venster%20Owncloud.PNG)
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/owncloud%20inlog%20pagina.JPG)
+
+**Als je bent ingelogd op je owncloud account gaan we nu de map waar dat de video opnames instaan toevoegen. Deze staat lokaal op de Raspberry Pi 4B, voeg volgende lijnen code toe helemaal beneden in de file van "config.php".
+
+**Spring eerst naar de map van de "config.php" file met volgend commando:**
+
+`cd /var/www/html/owncloud/config`
+
+**Bewerk de file "config.php" dan met het commando:**
+
+`sudo nano config.php`
+
+**Zet deze lijnen code beneden in deze file "config.php" en save deze:**
+
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Lokaal%20toegankelijk%20maken.PNG)
+
+**Nu kunnen we op owncloud deze lokale map toevoegen. Ga naar instellingen van owncloud en druk op opslaglimiet onder beheerder, voeg nu je map toe waar dat je video opnames inzitten**
+
+**Voeg de naam, externe opslag (Op lokaal zetten) en Configuratie (Het pad naar de map meegeven dit is: /home/pi/Nestkast-monitoring/Nestkast-montoring/Vogelkast)**
+
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Map%20lokaal%20toevoegen%20owncloud.JPG)
+
+**Nu zal je zien als je naar de home pagina van owncloud gaat dat je lokale map erbij staat.**
+
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Account.PNG)
 
 **Volledige installatie script voorbeeld:**
 
