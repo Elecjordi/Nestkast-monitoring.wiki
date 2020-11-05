@@ -52,7 +52,9 @@
 
 **Als het installatie script nu vraagt om iets te installeren of te overschrijven. Antwoord dan op alles "yes".**
 
-**Je zal nu merken dat de Raspberry Pi 4B na de reboot een vast ip adres heeft gekregen. Geef dit ip adres op om te verbinden met je Raspberry Pi 4B via putty SSH: 
+**Je zal nu merken dat de Raspberry Pi 4B na de reboot een vast ip adres heeft gekregen. Geef dit ip adres op om te verbinden met je Raspberry Pi 4B via putty SSH:**
+
+**Het ip adres is = **
 
 **Nu het installatie script is geïnstalleerd check dan eerst de file "config.php" of dat het ip adres van de Raspberry Pi 4B hier instaat.**
 
