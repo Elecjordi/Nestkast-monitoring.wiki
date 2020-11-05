@@ -68,9 +68,11 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20files%20die%20bewerkt%20zijn/Ip%20adres%20veranderen%20of%20toevoegen%20voor%20een%20goede%20werking.PNG)
 
-**Als dit gebeurd is surf dan naar "ipadres/owncloud" en je zal het inlog scherm van owncloud zien:**
+**Als dit gebeurd is surf dan naar "ipadres/owncloud" en je zal het inlog scherm van owncloud zien. Vul hier je inlog gegevens in en je owncloud account zal gemaakt worden.**
 
+**Voorbeeld:**
 
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/Inlog%20venster%20Owncloud.PNG)
 
 **Volledige installatie script voorbeeld:**
 
