@@ -100,7 +100,7 @@
 
 **Nu kunnen we op owncloud deze lokale map toevoegen. Ga naar instellingen van owncloud en druk op opslaglimiet onder beheerder, voeg nu je map toe waar dat je video opnames inzitten**
 
-**Voeg de naam, externe opslag (Op lokaal zetten) en Configuratie (Het pad naar de map meegeven dit is: /home/pi/Nestkast-monitoring/Nestkast-montoring/Vogelkast)**
+**Voeg de naam, externe opslag (Op lokaal zetten) en Configuratie (Het pad naar de map meegeven dit is: /home/pi/Nestkast-monitoring/Nestkast-monitoring/Vogelkast)**
 
 **Voorbeeld:**
 
