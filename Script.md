@@ -54,7 +54,11 @@
 
 **Je zal nu merken dat de Raspberry Pi 4B na de reboot een wifi netwerk heeft en een vast ip adres heeft gekregen. Verbind met dit netwerk en geef het ip adres op om te verbinden met je Raspberry Pi 4B via putty SSH:**
 
-**Het ip adres is = **
+**Verbinden met het netwerk van de Raspberry Pi 4B: SSID = RPI-Wifi, Pass = raspberry**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Wifi%20netwerk%20raspberry%20pi.pdf)
+
+**Het ip adres is = 192.168.0.1**
 
 **Nu het installatie script is geïnstalleerd check dan eerst de file "config.php" of dat het ip adres van de Raspberry Pi 4B hier instaat.**
 
