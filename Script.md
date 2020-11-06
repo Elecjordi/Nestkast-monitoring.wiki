@@ -58,7 +58,7 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Wifi%20netwerk%20files/Wifi%20netwerk%20raspberry%20pi.pdf)
 
-**Het ip adres is = 192.168.0.1**
+**Het ip adres voor verbinding met putty is = 192.168.0.1**
 
 **Nu het installatie script is geïnstalleerd check dan eerst de file "config.php" of dat het ip adres van de Raspberry Pi 4B hier instaat.**
 
