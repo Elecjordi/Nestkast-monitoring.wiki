@@ -118,3 +118,5 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/tree/main/Installatie%20script%20nestkast%20monitoring)
 
+[Terug naar homepage](https://github.com/Elecjordi/Nestkast-monitoring/wiki)
+
