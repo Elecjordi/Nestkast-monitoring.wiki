@@ -82,7 +82,7 @@
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Owncloud%20inlog%20voorbeelden/owncloud%20inlog%20pagina.JPG)
 
-**Als je bent ingelogd op je owncloud account gaan we nu de map waar dat de video opnames instaan toevoegen. Deze staat lokaal op de Raspberry Pi 4B, voeg volgende lijnen code toe helemaal beneden in de file van "config.php".
+**Als je bent ingelogd op je owncloud account gaan we nu de map waar dat de video opnames instaan toevoegen. Deze staat lokaal op de Raspberry Pi 4B, voeg volgende lijnen code toe helemaal beneden in de file van "config.php".**
 
 **Spring eerst naar de map van de "config.php" file met volgend commando:**
 
