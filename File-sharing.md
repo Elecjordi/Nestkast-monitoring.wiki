@@ -149,6 +149,10 @@
 
 `sudo python Nestkast.py`
 
+**Om de video opnames te kunnen afspelen heb je VLC media player nodig. Je kan deze media player downloaden met onderstaande link:**
+
+[Klik hier](https://www.videolan.org/vlc/index.nl.html)
+
 ## Bronnen:
 
 **Installatie owncloud:**
