@@ -60,3 +60,11 @@ Als laatste configuratie stappen moet je op de Raspberry Pi 4B de camera module 
 
 [Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Laatste%20configuratie%20stappen/124851166_753864985338765_7080909226060974924_n.jpg)
 
+## Filmpje gehele werking
+
+**Hier vind u de link naar het filmpje van de gehele werking:**
+
+[Klik hier](https://youtu.be/jhbMMHeMQJ0)
+
+
+
