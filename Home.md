@@ -54,5 +54,9 @@ Hier vind u het installatie script van de nestkast monitoring. Dit is gemakkelij
 
 ## Laatste configuratie stappen
 
-Als laatste configuratie stappen moet je op de Raspberry Pi 4B de camera module en SSH enable om te kunnen communiceren. Als dit is gebeurd zal het gehele systeem werken.
+Als laatste configuratie stappen moet je op de Raspberry Pi 4B de camera module en SSH enable om te kunnen communiceren. Als dit is gebeurd zal het gehele systeem werken. 
+
+**Voorbeeld:**
+
+[Klik hier](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Laatste%20configuratie%20stappen/124851166_753864985338765_7080909226060974924_n.jpg)
 
