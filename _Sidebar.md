@@ -18,4 +18,6 @@
 
 [Laatste configuratie stappen](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Laatste%20configuratie%20stappen/124851166_753864985338765_7080909226060974924_n.jpg)
 
+[Filmpje gehele werking](https://youtu.be/jhbMMHeMQJ0)
+
 
