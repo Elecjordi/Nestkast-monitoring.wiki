@@ -16,5 +16,6 @@
 
 [Script](https://github.com/Elecjordi/Nestkast-monitoring/wiki/Script)
 
+[Laatste configuratie stappen](https://github.com/Elecjordi/Nestkast-monitoring/blob/main/Laatste%20configuratie%20stappen/124851166_753864985338765_7080909226060974924_n.jpg)
 
 
